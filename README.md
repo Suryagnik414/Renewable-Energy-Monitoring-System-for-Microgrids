@@ -11,6 +11,47 @@ Unique Differentiators
 Predictive Maintenance with AI
 
 Urids waste 15–25% energy due to overloads, theft, and poor scheduling. By shedding non-critical loads and preventing failures, we can realistically recover 15–20% efficiency.
+Unique Differentiators
+
+Predictive Maintenance with AI
+
+Use low-cost vibration, temperature, and current sensors on turbines/panels/batteries.
+
+Apply ML models to detect early signs of battery degradation, solar panel dust accumulation, or wind turbine wear.
+
+Alert local operators before breakdowns occur.
+
+Community-Centric Mobile App
+
+Simple, icon-based offline-first Android app (since rural areas may have poor internet).
+
+App shows energy balance in colors (Green = surplus, Yellow = balanced, Red = deficit).
+
+Community role-based access: Operators manage load distribution, while villagers can check when appliances (like pumps or grinders) can be used.
+
+Smart Energy Routing (Efficiency Boost)
+
+Use IoT-enabled smart relays that automatically shed non-critical loads when energy drops below a threshold.
+
+Example: turn off community hall lights before irrigation pumps.
+
+Expected to boost effective efficiency by >15%.
+
+Theft & Loss Detection
+
+Current sensors at feeder lines detect sudden mismatches between generation and consumption → flag energy theft or cable faults.
+
+Gamified Community Engagement
+
+App includes a “Urja Score” showing how efficiently the community is using power.
+
+Higher scores unlock incentives from NGOs/Gov schemes (awareness + motivation).
+
+Low-Cost & Scalable Hardware
+
+NodeMCU/ESP32 based IoT nodes with LoRa/mesh networking → covers large rural areas without costly internet.
+
+Central Raspberry Pi acts as a local edge server + AI brain
 
 
 Double You may face ----> 
