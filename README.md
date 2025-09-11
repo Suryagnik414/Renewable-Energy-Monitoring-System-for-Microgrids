@@ -7,51 +7,36 @@ A low-cost hybrid IoT system with real-time alerts and predictive analytics, uni
 Core Concept
 An IoT + AI based energy guardian system for rural solar/wind microgrids that not only monitors generation, storage, and consumption in real time but also predicts inefficiencies, theft, and failures using machine learning and low-cost sensors.
 
-Unique Differentiators
-Predictive Maintenance with AI
 
-Urids waste 15–25% energy due to overloads, theft, and poor scheduling. By shedding non-critical loads and preventing failures, we can realistically recover 15–20% efficiency.
-Unique Differentiators
+## ✨ Key Features
 
-Predictive Maintenance with AI
+- 🔧 **Predictive Maintenance with AI**  
+  - Vibration, temperature, and current sensors on turbines/panels/batteries.  
+  - ML models detect battery degradation, solar panel dust, or turbine wear.  
+  - Early alerts prevent breakdowns and extend component life.
 
-Use low-cost vibration, temperature, and current sensors on turbines/panels/batteries.
+- 📱 **Community-Centric Mobile App**  
+  - Offline-first, icon-based, local-language friendly.  
+  - Color-coded energy balance (Green = surplus, Yellow = balanced, Red = deficit).  
+  - Role-based: Operators manage load, villagers view usage timing.  
 
-Apply ML models to detect early signs of battery degradation, solar panel dust accumulation, or wind turbine wear.
+- ⚡ **Smart Energy Routing**  
+  - IoT-enabled relays shed non-critical loads automatically.  
+  - Example: Switch off hall lights before irrigation pumps.  
+  - Improves effective efficiency by **15–20%**.
 
-Alert local operators before breakdowns occur.
+- 🔒 **Theft & Loss Detection**  
+  - Current sensors on feeder lines detect mismatches in generation vs. consumption.  
+  - Flags theft or cable faults instantly.
 
-Community-Centric Mobile App
+- 🎮 **Gamified Engagement**  
+  - “Urja Score” shows how efficiently the community uses energy.  
+  - Higher scores can unlock NGO/Govt incentives.
 
-Simple, icon-based offline-first Android app (since rural areas may have poor internet).
-
-App shows energy balance in colors (Green = surplus, Yellow = balanced, Red = deficit).
-
-Community role-based access: Operators manage load distribution, while villagers can check when appliances (like pumps or grinders) can be used.
-
-Smart Energy Routing (Efficiency Boost)
-
-Use IoT-enabled smart relays that automatically shed non-critical loads when energy drops below a threshold.
-
-Example: turn off community hall lights before irrigation pumps.
-
-Expected to boost effective efficiency by >15%.
-
-Theft & Loss Detection
-
-Current sensors at feeder lines detect sudden mismatches between generation and consumption → flag energy theft or cable faults.
-
-Gamified Community Engagement
-
-App includes a “Urja Score” showing how efficiently the community is using power.
-
-Higher scores unlock incentives from NGOs/Gov schemes (awareness + motivation).
-
-Low-Cost & Scalable Hardware
-
-NodeMCU/ESP32 based IoT nodes with LoRa/mesh networking → covers large rural areas without costly internet.
-
-Central Raspberry Pi acts as a local edge server + AI brain
+- 💡 **Low-Cost, Scalable Hardware**  
+  - ESP32/NodeMCU IoT nodes with **LoRa mesh networking** (1–3 km range per hop).  
+  - Raspberry Pi as local **edge server + AI brain**.  
+  - Modular design supports **multi-village scaling**.
 
 
 Double You may face ----> 
